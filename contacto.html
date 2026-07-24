@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlashBang - Contactos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon" href="img/control-pad-vector-icon.jpg" type="image/jpeg">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success border border-primary-subtle p-3">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="inicio.html"><i class="bi bi-controller"></i> FlashBang</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="inicio.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+         <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="nosotros.html">Nosotros</a>
+        </li><li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="tienda.html">Tienda</a>
+        </li><li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+        </li>
+            
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Más
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+            <li><hr class="dropdown-divider"></li>
+          </ul>
+
+    </div>
+  </div>
+</nav>
+    
+    <section class="bg-dark text-white py-5 text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold">
+            Contáctanos
+        </h1>
+
+        <p class="lead">
+            ¿Tienes alguna consulta? Estamos listos para ayudarte.
+        </p>
+    </div>
+</section>
+
+
+                <section class="container py-5">
+
+            <div class="row">
+
+            <div class="col-lg-7">
+
+            <h2 class="mb-4">
+            Envíanos un mensaje
+            </h2>
+
+            <form>
+
+            <div class="mb-3">
+            <label class="form-label">Nombre completo</label>
+            <input type="text" class="form-control" placeholder="Ingrese su nombre">
+            </div>
+
+            <div class="mb-3">
+            <label class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" placeholder="correo@ejemplo.com">
+            </div>
+
+            <div class="mb-3">
+            <label class="form-label">Asunto</label>
+            <input type="text" class="form-control">
+            </div>
+
+            <div class="mb-3">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-control" rows="5"></textarea>
+            </div>
+
+            <button
+            class="btn btn-success"
+            data-bs-toggle="modal"
+            data-bs-target="#mensajeEnviado">
+
+            Enviar mensaje
+
+            </button>
+
+            </form>
+
+</div>
+
+
+                <div class="col-lg-5">
+
+            <div class="card shadow">
+
+            <div class="card-body">
+
+            <h3 class="mb-4">
+            Información
+            </h3>
+
+            <p>
+            <i class="bi bi-geo-alt-fill text-success"></i>
+            Av. Javier Prado 1234, Lima
+            </p>
+
+            <p>
+            <i class="bi bi-telephone-fill text-success"></i>
+            +51 999 888 777
+            </p>
+
+            <p>
+            <i class="bi bi-envelope-fill text-success"></i>
+            contacto@flashbang.com
+            </p>
+
+            <p>
+            <i class="bi bi-clock-fill text-success"></i>
+            Lunes a Sábado
+            9:00 am - 8:00 pm
+            </p>
+
+            </div>
+
+            <hr>
+
+            <h5 class="mt-4 mb-3">
+            Nuestra ubicación
+            </h5>
+
+            <div class="ratio ratio-16x9 rounded overflow-hidden">
+
+            <iframe
+            src="https://www.google.com/maps?q=Lima,Peru&output=embed"
+            allowfullscreen
+            loading="lazy">
+            </iframe>
+
+            </div>
+
+            </div>
+
+            </div>
+
+            </div>
+
+</section>
+
+                <div class="modal fade" id="mensajeEnviado">
+
+            <div class="modal-dialog">
+
+            <div class="modal-content">
+
+            <div class="modal-header">
+
+            <h5 class="modal-title">
+            Mensaje enviado
+            </h5>
+
+            <button
+            class="btn-close"
+            data-bs-dismiss="modal">
+            </button>
+
+            </div>
+
+            <div class="modal-body">
+
+            Gracias por contactarnos.
+            Te responderemos lo antes posible.
+
+            </div>
+
+            <div class="modal-footer">
+
+            <button
+            class="btn btn-success"
+            data-bs-dismiss="modal">
+
+            Aceptar
+
+            </button>
+
+            </div>
+
+            </div>
+
+            </div>
+
+            </div>
+
+            <section class="text-center py-4 bg-light">
+
+            <h3>Síguenos</h3>
+
+            <a href="#" class="btn btn-outline-success m-2">
+            <i class="bi bi-facebook"></i>
+            Facebook
+            </a>
+
+            <a href="#" class="btn btn-outline-success m-2">
+            <i class="bi bi-instagram"></i>
+            Instagram
+            </a>
+
+            <a href="#" class="btn btn-outline-success m-2">
+            <i class="bi bi-tiktok"></i>
+            TikTok
+            </a>
+
+            <a href="#" class="btn btn-outline-success m-2">
+            <i class="bi bi-youtube"></i>
+            YouTube
+            </a>
+
+            </section>
+
+
+             <footer class="bg-success text-white text-center py-4">
+
+            <p class="mb-1">
+            © 2026 FlashBang - Tienda Gamer
+            </p>
+
+            <p class="mb-0">
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-instagram mx-3"></i>
+            <i class="bi bi-twitter-x"></i>
+            </p>
+
+            </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
